@@ -22,8 +22,16 @@ Trading AI combines deterministic market-analysis engines with an LLM orchestrat
 
 ```text
 trading-ai/
-├── frontend/                 # Next.js application
-├── backend/                  # FastAPI application
+├── backend/
+│   ├── app/
+│   │   ├── api/routes/         # HTTP endpoints
+│   │   └── main.py             # FastAPI application entry point
+│   ├── tests/
+│   ├── pyproject.toml
+│   └── README.md
+├── docs/
+│   └── learning/               # Persian, step-by-step project lessons
+├── frontend/                   # Planned: Next.js application
 ├── engines/
 │   ├── crypto/
 │   ├── forex/
@@ -35,9 +43,8 @@ trading-ai/
 │   ├── prompts/
 │   ├── explainers/
 │   └── validators/
-├── backtesting/              # Later milestone; historical evaluation
-├── tests/
-├── docker-compose.yml
+├── backtesting/                # Later milestone; historical evaluation
+├── .gitignore
 └── README.md
 ```
 
@@ -63,4 +70,6 @@ Backtesting and paper trading are later milestones. Live account connections and
 
 ## Development status
 
-Initial repository setup. Implementation has not started yet.
+**Step 1 complete:** the initial FastAPI backend scaffold, a process-level health endpoint, a basic automated test, setup instructions, and the first backend learning note are committed.
+
+The health endpoint only confirms that the API process responds. Database, market-data, and analysis-engine health checks are not implemented yet.
